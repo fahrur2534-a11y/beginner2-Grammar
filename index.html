@@ -1,128 +1,340 @@
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About My Family - Writing Exercise</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-body{
-    font-family: Arial, sans-serif;
-    max-width: 900px;
-    margin: auto;
-    padding: 20px;
-    background:#f4f6f9;
-}
+  <title>Grammar Task - Modal Verbs</title>
 
-.container{
-    background:white;
-    padding:25px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.1);
-}
+  <style>
 
-h1,h2{
-    color:#2c3e50;
-}
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
 
-textarea{
-    width:100%;
-    min-height:120px;
-    padding:10px;
-    margin-top:10px;
-}
+    body{
+      font-family:Arial, sans-serif;
+      background:#f4f7fb;
+      color:#333;
+      line-height:1.7;
+      padding:20px;
+    }
 
-input{
-    padding:8px;
-    margin:5px;
-}
+    .container{
+      max-width:1000px;
+      margin:auto;
+      background:#ffffff;
+      padding:35px;
+      border-radius:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
 
-button{
-    background:#3498db;
-    color:white;
-    border:none;
-    padding:12px 20px;
-    border-radius:5px;
-    cursor:pointer;
-}
+    h1{
+      text-align:center;
+      color:#2c3e50;
+      margin-bottom:10px;
+    }
 
-button:hover{
-    background:#2980b9;
-}
+    .subtitle{
+      text-align:center;
+      color:#555;
+      margin-bottom:25px;
+    }
 
-.correct{
-    color:green;
-    font-weight:bold;
-}
+    .instruction-box{
+      background:#eef6ff;
+      border-left:5px solid #3498db;
+      padding:18px;
+      border-radius:8px;
+      margin-bottom:30px;
+    }
 
-.wrong{
-    color:red;
-    font-weight:bold;
-}
-</style>
+    .question{
+      background:#fafafa;
+      padding:18px;
+      border-radius:8px;
+      margin-bottom:18px;
+    }
+
+    .question p{
+      font-weight:bold;
+      margin-bottom:12px;
+    }
+
+    label{
+      display:block;
+      margin:8px 0;
+      cursor:pointer;
+    }
+
+    input[type="radio"]{
+      margin-right:8px;
+    }
+
+    button{
+      width:100%;
+      padding:15px;
+      background:#3498db;
+      color:white;
+      border:none;
+      border-radius:8px;
+      font-size:16px;
+      cursor:pointer;
+      margin-top:25px;
+    }
+
+    button:hover{
+      background:#2980b9;
+    }
+
+    .result{
+      margin-top:25px;
+      text-align:center;
+      font-size:24px;
+      font-weight:bold;
+    }
+
+    .correct{
+      color:green;
+    }
+
+    .wrong{
+      color:red;
+    }
+
+    .answer-key{
+      margin-top:40px;
+      background:#f9f9f9;
+      padding:25px;
+      border-radius:10px;
+    }
+
+    .answer-key h2{
+      margin-bottom:15px;
+      color:#2c3e50;
+    }
+
+    .answer-key ol{
+      margin-left:20px;
+    }
+
+    .answer-key li{
+      margin-bottom:8px;
+    }
+
+    @media(max-width:768px){
+
+      .container{
+        padding:20px;
+      }
+
+      h1{
+        font-size:28px;
+      }
+
+    }
+
+  </style>
+
 </head>
+
 <body>
 
-<div class="container">
+  <div class="container">
 
-<hr>
+    <h1>INTERMEDIATE GRAMMAR TASK</h1>
 
-<h2>Part A: Fill in the blanks</h2>
+    <div class="subtitle">
+      Topic: Modal Verbs (Can, Could, Would) <br>
+      Level: Beginner
+    </div>
 
-<p>1. Kelly lives in
-<input id="q1"></p>
+    <div class="instruction-box">
 
-<p>2. Kelly's mother's name is
-<input id="q2"></p>
+      <strong>Instructions:</strong><br>
+      Choose the correct answer.
 
-<p>3. Kelly's father works in a
-<input id="q3"></p>
+    </div>
 
-<p>4. Kelly's sister loves listening to
-<input id="q4"></p>
+    <form id="quizForm">
 
-<p>5. Brandy is a pet
-<input id="q5"></p>
+      <div class="question">
+        <p>1. ______ you pass me the plate, please?</p>
 
-<button onclick="checkAnswers()">Check Answers</button>
+        <label><input type="radio" name="q1" value="a"> a. Can</label>
+        <label><input type="radio" name="q1" value="b"> b. Could</label>
+        <label><input type="radio" name="q1" value="c"> c. Would</label>
+      </div>
 
-<p id="result"></p>
+      <div class="question">
+        <p>2. Would you ______ some soup?</p>
 
-<hr>
+        <label><input type="radio" name="q2" value="a"> a. like</label>
+        <label><input type="radio" name="q2" value="b"> b. likes</label>
+        <label><input type="radio" name="q2" value="c"> c. liking</label>
+      </div>
 
-<h2>Part B: Write About Your Family</h2>
+      <div class="question">
+        <p>3. ______ I have a taste?</p>
 
-<p>Write 5–8 sentences about your family.</p>
+        <label><input type="radio" name="q3" value="a"> a. Can</label>
+        <label><input type="radio" name="q3" value="b"> b. Could</label>
+        <label><input type="radio" name="q3" value="c"> c. Would</label>
+      </div>
 
-<textarea placeholder="My name is..."></textarea>
+      <div class="question">
+        <p>4. Amy ______ bring some dessert to the house.</p>
 
-</div>
+        <label><input type="radio" name="q4" value="a"> a. can</label>
+        <label><input type="radio" name="q4" value="b"> b. could</label>
+        <label><input type="radio" name="q4" value="c"> c. would</label>
+      </div>
 
-<script>
-function checkAnswers(){
+      <div class="question">
+        <p>5. ______ you like to come to our house for dinner?</p>
 
-let score = 0;
+        <label><input type="radio" name="q5" value="a"> a. Can</label>
+        <label><input type="radio" name="q5" value="b"> b. Would</label>
+        <label><input type="radio" name="q5" value="c"> c. Could</label>
+      </div>
 
-const answers = {
-q1:"california",
-q2:"carmen",
-q3:"bank",
-q4:"music",
-q5:"dog"
-};
+      <div class="question">
+        <p>6. Daisy says Amy ______ take special sweets to their house.</p>
 
-for(let id in answers){
-let user = document.getElementById(id).value.trim().toLowerCase();
+        <label><input type="radio" name="q6" value="a"> a. can</label>
+        <label><input type="radio" name="q6" value="b"> b. could</label>
+        <label><input type="radio" name="q6" value="c"> c. would</label>
+      </div>
 
-if(user === answers[id]){
-score++;
-}
-}
+      <div class="question">
+        <p>7. ______ you send some photos to Amy, please?</p>
 
-document.getElementById("result").innerHTML =
-"You got " + score + " out of 5 correct!";
-}
-</script>
+        <label><input type="radio" name="q7" value="a"> a. Could</label>
+        <label><input type="radio" name="q7" value="b"> b. Would</label>
+        <label><input type="radio" name="q7" value="c"> c. Both a and b</label>
+      </div>
+
+      <div class="question">
+        <p>8. We ______ celebrate Chinese New Year together tomorrow.</p>
+
+        <label><input type="radio" name="q8" value="a"> a. can</label>
+        <label><input type="radio" name="q8" value="b"> b. could</label>
+        <label><input type="radio" name="q8" value="c"> c. would</label>
+      </div>
+
+      <div class="question">
+        <p>9. ______ I speak to Amy, please?</p>
+
+        <label><input type="radio" name="q9" value="a"> a. Can</label>
+        <label><input type="radio" name="q9" value="b"> b. Could</label>
+        <label><input type="radio" name="q9" value="c"> c. Would</label>
+      </div>
+
+      <div class="question">
+        <p>10. Oliver says they ______ study at home for the afternoon.</p>
+
+        <label><input type="radio" name="q10" value="a"> a. can</label>
+        <label><input type="radio" name="q10" value="b"> b. could</label>
+        <label><input type="radio" name="q10" value="c"> c. would</label>
+      </div>
+
+      <button type="button" onclick="checkAnswers()">
+        Submit Answers
+      </button>
+
+    </form>
+
+    <div id="result" class="result"></div>
+
+    <div class="answer-key">
+
+      <h2>Answer Key</h2>
+
+      <ol>
+        <li>b. Could</li>
+        <li>a. like</li>
+        <li>a. Can</li>
+        <li>b. could</li>
+        <li>b. Would</li>
+        <li>a. can</li>
+        <li>c. Both a and b</li>
+        <li>a. can</li>
+        <li>b. Could</li>
+        <li>b. could</li>
+      </ol>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    function checkAnswers(){
+
+      const answers = {
+
+        q1:"b",
+        q2:"a",
+        q3:"a",
+        q4:"b",
+        q5:"b",
+        q6:"a",
+        q7:"c",
+        q8:"a",
+        q9:"b",
+        q10:"b"
+
+      };
+
+      let score = 0;
+      let total = 10;
+
+      for(let key in answers){
+
+        const options = document.getElementsByName(key);
+
+        for(let option of options){
+
+          option.parentElement.style.color = "#333";
+
+          if(option.checked){
+
+            if(option.value === answers[key]){
+
+              score++;
+              option.parentElement.style.color = "green";
+
+            } else {
+
+              option.parentElement.style.color = "red";
+
+            }
+
+          }
+
+        }
+
+      }
+
+      const result = document.getElementById("result");
+
+      result.innerHTML = `Your Score: ${score} / ${total}`;
+
+      if(score >= 8){
+
+        result.className = "result correct";
+
+      } else {
+
+        result.className = "result wrong";
+
+      }
+
+    }
+
+  </script>
 
 </body>
 </html>
